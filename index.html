@@ -1,104 +1,284 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SRIHARI G Portfolio</title>
+    <title>Srihari G | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <!-- Navigation -->
     <header>
-        <nav>
-            <h2 class="logo">Portfolio</h2>
-            <ul>
+        <nav class="navbar">
+            <a href="#home" class="logo">SRIHARI<span>.</span></a>
+
+            <ul class="nav-links" id="navLinks">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
+
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">☀️</button>
+                <button id="menuToggle" class="menu-btn" aria-label="Toggle menu">☰</button>
+            </div>
         </nav>
     </header>
 
+    <!-- Home -->
     <section id="home" class="hero">
         <div class="hero-content">
-            <h1>Hi, I'm <span>SRIHARI G</span></h1>
-            <p>Frontend Developer | Designer | Student</p>
-            <a href="#contact" class="btn">Contact Me</a>
+            <p class="intro">HELLO, I'M</p>
+
+            <h1>Srihari <span>G</span></h1>
+
+            <h2>Java Developer | Web Developer</h2>
+
+            <p class="hero-description">
+                Computer Science and Engineering student passionate
+                about Java programming, web development and building
+                useful applications.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">View Projects</a>
+
+                <a href="resume.pdf" download class="btn secondary-btn">
+                    Download Resume ↓
+                </a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/SRIHARI1327"
+                   target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a href="www.linkedin.com/in/srihari-g-4b8816359" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                <a href="mailto:sriharig132007@gmail.com">Email ↗</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="image-border">
+                <img src="images/profile.jpeg"
+                     alt="Srihari G - Profile Photo">
+            </div>
         </div>
     </section>
 
+    <!-- About -->
     <section id="about" class="section">
-        <h2>About Me</h2>
-        <p>
-        I am a passionate programmer currently on my learning journey in software and web development. Java is my strongest programming language, and I enjoy building applications, solving programming challenges, and improving my problem-solving skills. I also have a basic understanding of C programming and am currently learning Python at a beginner level.
+        <div class="section-heading">
+            <p>GET TO KNOW ME</p>
+            <h2>About Me</h2>
+        </div>
 
-In web development, I have experience creating responsive and user-friendly interfaces using HTML and CSS. I am continuously expanding my knowledge and exploring new technologies to strengthen my development skills.
+        <div class="about-content">
+            <p>
+                I am a Computer Science and Engineering student at
+                Erode Sengunthar Engineering College, with a strong
+                interest in Java programming and web development.
+            </p>
 
-Currently, I am focusing on learning JDBC and Java Servlets to build database-driven and web-based Java applications. My goal is to grow into a full-stack software developer by gaining practical experience through projects and continuous learning. I enjoy creating innovative solutions and improving my skills one step at a time.
-        </p>
+            <p>
+                Java is my primary programming language. I also have
+                knowledge of HTML, CSS and JavaScript, along with
+                basic experience in Node.js, Express.js and MySQL.
+            </p>
+
+            <p>
+                I have worked on projects including a Java Student
+                Management System, a Food and Essentials Donation
+                Platform, and a Secure Print Job Orchestration System
+                with Resource Analytics.
+            </p>
+
+            <p>
+                I have also taken the role of Team Leader in a team
+                project, gaining experience in coordination,
+                communication and teamwork.
+            </p>
+
+            <p>
+                My goal is to become a skilled software developer
+                and continuously improve my technical and
+                problem-solving abilities.
+            </p>
+
+            <div class="education-box">
+                <h3>Education</h3>
+                <h4>B.E. Computer Science and Engineering</h4>
+                <p>Erode Sengunthar Engineering College</p>
+                <p>Expected Graduation: 2028 | CGPA: 7.31</p>
+            </div>
+        </div>
     </section>
 
+    <!-- Skills -->
     <section id="skills" class="section">
-        <h2>Skills</h2>
-        <div class="cards">
-            <div class="card">
-                <h3>JAVA</h3>
-                <p>Intermediate</p>
+        <div class="section-heading">
+            <p>WHAT I KNOW</p>
+            <h2>Technical Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-card">
+                <span>☕</span>
+                <h3>Java</h3>
+                <p>Programming</p>
             </div>
-            <div class="card">
-                <h3>C</h3>
+
+            <div class="skill-card">
+                <span>🌐</span>
+                <h3>HTML</h3>
+                <p>Frontend</p>
+            </div>
+
+            <div class="skill-card">
+                <span>🎨</span>
+                <h3>CSS</h3>
+                <p>Frontend</p>
+            </div>
+
+            <div class="skill-card">
+                <span>⚡</span>
+                <h3>JavaScript</h3>
                 <p>Basic</p>
             </div>
-            <div class="card">
-                <h3>Python</h3>
-                <p>beginner</p>
+
+            <div class="skill-card">
+                <span>⚙️</span>
+                <h3>Node.js & Express.js</h3>
+                <p>Basic Backend</p>
             </div>
-            <div class="card">
-                 <h3>HTML</h3>
-                 <p>Intermediate</p>
+
+            <div class="skill-card">
+                <span>⚛️</span>
+                <h3>React</h3>
+                <p>Basic</p>
             </div>
-            <div class="card">
-                 <h3>CSS</h3>
-                 <p>Intermediate</p>
+
+            <div class="skill-card">
+                <span>🗄️</span>
+                <h3>MySQL</h3>
+                <p>Database</p>
+            </div>
+
+            <div class="skill-card">
+                <span>🛠️</span>
+                <h3>Git & VS Code</h3>
+                <p>Tools</p>
             </div>
         </div>
     </section>
 
+    <!-- Projects -->
     <section id="projects" class="section">
-        <h2>Projects</h2>
-        <div class="cards">
-                <div class="card">
-                   <h2>Project 1</h2>
-                   <h4 style="color:lightseagreen;">Java Student Management System</h4>
-                   <p>A Java console-based Student Management System developed using arrays, classes, methods, loops, and switch statements. Supports student insertion, display, and search operations.</p>
-                   <a href="https://github.com/SRIHARI1327/Java-Titan-V1-Student-Management-System.git"
-                     target="_blank"
-                     class="source-btn">
-                      Source Code
-                    </a>
-                </div>  
-            <div class="card">
-                <h3>Project 2</h3>
-                <p>Project Description</p>
+        <div class="section-heading">
+            <p>MY WORK</p>
+            <h2>Featured Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <div class="project-number">01</div>
+                <h3>Java Student Management System</h3>
+
+                <p>
+                    A Java console-based application developed using
+                    arrays, classes, methods, loops and switch
+                    statements. Supports student insertion,
+                    display and search operations.
+                </p>
+
+                <div class="tech-tags">
+                    <span>Java</span>
+                    <span>OOP</span>
+                </div>
+
+                <a href="https://github.com/SRIHARI1327/Java-Titan-V1-Student-Management-System.git"
+                   target="_blank" rel="noopener noreferrer"
+                   class="project-link">Source Code ↗</a>
             </div>
-            <div class="card">
-                <h3>Project 3</h3>
-                <p>Project Description</p>
+
+            <div class="project-card">
+                <div class="project-number">02</div>
+                <h3>Secure Print Job Orchestration</h3>
+
+                <p>
+                    A web-based secure print-job workflow with user
+                    authentication, print-job submission, status
+                    tracking and resource-usage monitoring.
+                    Final testing is in progress.
+                </p>
+
+                <div class="tech-tags">
+                    <span>Node.js</span>
+                    <span>Express.js</span>
+                    <span>MySQL</span>
+                </div>
+
+                <p class="project-note">Startup project</p>
             </div>
+
+            <div class="project-card">
+                <div class="project-number">03</div>
+                <h3>Food and Essentials Donation Platform</h3>
+
+                <p>
+                    An AI-assisted web project created using Lovable.
+                    Designed to connect donors with people who need
+                    food and essential-item support.
+                </p>
+
+                <div class="tech-tags">
+                    <span>Lovable</span>
+                    <span>Web Project</span>
+                </div>
+            </div>
+
         </div>
     </section>
 
+    <!-- Contact -->
     <section id="contact" class="section">
-        <h2>Contact</h2>
-        <p>Email: sriharig132007@example.com</p>
-        <p>Phone: +91 7339029226</p>
+        <div class="section-heading">
+            <p>LET'S CONNECT</p>
+            <h2>Contact Me</h2>
+        </div>
+
+        <div class="contact-content">
+            <p>
+                Interested in working together or discussing an
+                opportunity? Feel free to contact me.
+            </p>
+
+            <a href="mailto:sriharig132007@gmail.com" class="btn primary-btn">
+                Send Me an Email
+            </a>
+
+            <p class="contact-detail">
+                Email: sriharig132007@gmail.com
+            </p>
+
+            <p class="contact-detail">
+                Phone: +91 7339029226
+            </p>
+
+            <p class="contact-detail">
+                Location: Erode, Tamil Nadu
+            </p>
+        </div>
     </section>
 
     <footer>
-        <p>© 2026 Your Name. All Rights Reserved.</p>
+        <p>© 2026 Srihari G. All Rights Reserved.</p>
+        <a href="#home">Back to Top ↑</a>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>
